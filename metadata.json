@@ -1,0 +1,10 @@
+{
+  "name": "HIT-MANSLADE WAVE AUDIO CONVERTER",
+  "description": "3D surround sound automotive bass subwoofer emulator with physical cabin rattle, live mic/app detection, admin god mode master tracks, and WAV export.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
